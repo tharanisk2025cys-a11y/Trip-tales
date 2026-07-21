@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budget Calculator — Trip Tales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="planner.html">Planner</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="budget.html">Budget</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="weather.html">Weather</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="planner.html" class="btn btn-primary btn-sm">Plan Your Trip</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img class="banner-img" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1600&auto=format&fit=crop" alt="Beach coastline in Goa">
+  <div class="banner-overlay"></div>
+  <div class="container">
+    <div class="eyebrow">Budget Calculator</div>
+    <h1>Know the real cost before you go</h1>
+    <p>Break your India trip down by category and see the total, and the cost per traveler.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container card-grid grid-2" style="align-items:start;">
+    <div class="planner-panel reveal">
+      <div class="form-grid">
+        <div class="field">
+          <label for="b-travelers">Number of travelers</label>
+          <input type="number" id="b-travelers" min="1" value="2">
+        </div>
+        <div class="field">
+          <label for="b-hotel">Hotel cost (₹)</label>
+          <input type="number" id="b-hotel" min="0" value="6000">
+        </div>
+        <div class="field">
+          <label for="b-food">Food cost (₹)</label>
+          <input type="number" id="b-food" min="0" value="3000">
+        </div>
+        <div class="field">
+          <label for="b-transport">Transport cost (₹)</label>
+          <input type="number" id="b-transport" min="0" value="4000">
+        </div>
+        <div class="field">
+          <label for="b-shopping">Shopping budget (₹)</label>
+          <input type="number" id="b-shopping" min="0" value="2000">
+        </div>
+        <div class="field">
+          <label for="b-other">Other expenses (₹)</label>
+          <input type="number" id="b-other" min="0" value="1500">
+        </div>
+      </div>
+      <button class="btn btn-primary btn-block" id="b-calc" style="margin-top:24px;">Calculate Budget</button>
+    </div>
+
+    <div class="reveal">
+      <div class="budget-result" id="budget-result">
+        <span style="font-size:0.85rem;opacity:0.85;">Estimated total trip cost</span>
+        <div class="total" id="b-total">₹0</div>
+        <div class="per-person" id="b-per-person">₹0 per person</div>
+        <div class="budget-breakdown" id="b-breakdown"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+      <p>Trip Tales helps everyday travelers plan smarter trips across India — itineraries, budgets, routes and weather, all in one lightweight app.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul>
+      <li><a href="planner.html">Trip Planner</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="budget.html">Budget Calculator</a></li>
+      <li><a href="hotels.html">Hotels</a></li>
+    </ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="weather.html">Weather</a></li>
+    </ul></div>
+    <div><h4>Stay in the loop</h4><ul><li><a href="contact.html">Get travel tips &amp; deals →</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Trip Tales. Built as a demo travel-planning project.</div>
+</footer>
+
+<div class="back-to-top" aria-label="Back to top">↑</div>
+
+<script src="js/script.js"></script>
+<script src="js/budget.js"></script>
+</body>
+</html>

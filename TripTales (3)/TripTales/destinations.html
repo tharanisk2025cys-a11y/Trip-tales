@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations — Trip Tales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="planner.html">Planner</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="budget.html">Budget</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="weather.html">Weather</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="planner.html" class="btn btn-primary btn-sm">Plan Your Trip</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img class="banner-img" src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1600&auto=format&fit=crop" alt="Amber Fort in Jaipur, Rajasthan">
+  <div class="banner-overlay"></div>
+  <div class="container">
+    <div class="eyebrow">Destination Explorer</div>
+    <h1>Find your next Indian getaway</h1>
+    <p>Search or filter by vibe to browse hand-picked destinations across India.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="search-bar reveal">
+      <input type="text" id="dest-search" placeholder="Search a destination, e.g. Goa, Ooty, Jaipur...">
+    </div>
+    <div class="filter-chips reveal">
+      <div class="filter-chip active" data-cat="All">All</div>
+      <div class="filter-chip" data-cat="Hills">Hills</div>
+      <div class="filter-chip" data-cat="Beach">Beach</div>
+      <div class="filter-chip" data-cat="Heritage">Heritage</div>
+      <div class="filter-chip" data-cat="Nature">Nature</div>
+    </div>
+    <div class="card-grid grid-4" id="dest-grid"></div>
+    <p id="no-results" style="display:none;color:var(--text-muted);margin-top:20px;">No destinations match your search — try a different term.</p>
+  </div>
+</section>
+
+<!-- ============ MAP & ROUTE ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Map &amp; Route</div>
+      <h2>See it on the map</h2>
+      <p>Search a destination to preview its location, distance and estimated travel time.</p>
+    </div>
+    <div class="form-grid reveal" style="margin-bottom:24px;max-width:640px;">
+      <div class="field">
+        <label for="map-from">From</label>
+        <input type="text" id="map-from" placeholder="e.g. Chennai" value="Chennai">
+      </div>
+      <div class="field">
+        <label for="map-to">To</label>
+        <input type="text" id="map-to" placeholder="e.g. Ooty">
+      </div>
+    </div>
+    <button class="btn btn-primary reveal" id="map-search-btn" style="margin-bottom:24px;">Search Route →</button>
+    <div class="map-wrap reveal">
+      <div class="map-placeholder" id="map-placeholder">
+        <div class="icon-big">🗺️</div>
+        <h3>Interactive map goes here</h3>
+        <p style="max-width:420px;font-size:0.9rem;">This demo estimates distance &amp; travel time locally. To show a live map, add your Google Maps API key in <code>js/map.js</code> and it will render here automatically.</p>
+        <div class="map-route-info" id="map-route-info" style="display:none;">
+          <div class="chip">📍 <span id="route-from"></span> → <span id="route-to"></span></div>
+          <div class="chip">📏 <span id="route-distance"></span></div>
+          <div class="chip">⏱️ <span id="route-duration"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+      <p>Trip Tales helps everyday travelers plan smarter trips across India — itineraries, budgets, routes and weather, all in one lightweight app.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul>
+      <li><a href="planner.html">Trip Planner</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="budget.html">Budget Calculator</a></li>
+      <li><a href="hotels.html">Hotels</a></li>
+    </ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="weather.html">Weather</a></li>
+    </ul></div>
+    <div><h4>Stay in the loop</h4><ul><li><a href="contact.html">Get travel tips &amp; deals →</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Trip Tales. Built as a demo travel-planning project.</div>
+</footer>
+
+<div class="back-to-top" aria-label="Back to top">↑</div>
+
+<script src="js/script.js"></script>
+<script src="js/destinations-data.js"></script>
+<script src="js/destinations.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>

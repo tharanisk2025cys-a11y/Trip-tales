@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trip Planner — Trip Tales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="planner.html">Planner</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="budget.html">Budget</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="weather.html">Weather</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="planner.html" class="btn btn-primary btn-sm">Plan Your Trip</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img class="banner-img" src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1600&auto=format&fit=crop" alt="Snow-capped mountains near Manali, Himachal Pradesh">
+  <div class="banner-overlay"></div>
+  <div class="container">
+    <div class="eyebrow">Trip Planner</div>
+    <h1>Tell us the shape of your India trip</h1>
+    <p>Fill in a few details and we'll put together a sample day-by-day itinerary you can tweak.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="planner-panel reveal">
+      <form id="planner-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="from">Starting location</label>
+            <input type="text" id="from" placeholder="e.g. Chennai" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="to">Destination</label>
+            <input type="text" id="to" placeholder="e.g. Ooty" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="travelers">Number of travelers</label>
+            <input type="number" id="travelers" min="1" value="2" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="budget">Budget (₹)</label>
+            <input type="number" id="budget" min="1000" step="500" placeholder="e.g. 25000" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="days">Number of days</label>
+            <input type="number" id="days" min="1" max="14" value="3" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field">
+            <label for="date">Travel date</label>
+            <input type="date" id="date" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="field full">
+            <label>Transportation mode</label>
+            <div class="transport-options">
+              <label class="transport-opt" data-mode="car"><input type="radio" name="mode" value="Car"><span class="icon">🚗</span>Car</label>
+              <label class="transport-opt" data-mode="bus"><input type="radio" name="mode" value="Bus"><span class="icon">🚌</span>Bus</label>
+              <label class="transport-opt selected" data-mode="train"><input type="radio" name="mode" value="Train" checked><span class="icon">🚆</span>Train</label>
+              <label class="transport-opt" data-mode="flight"><input type="radio" name="mode" value="Flight"><span class="icon">✈️</span>Flight</label>
+            </div>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:28px;">Plan Trip →</button>
+      </form>
+
+      <div class="itinerary" id="itinerary-output"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVEL CHECKLIST ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Don't forget</div>
+      <h2>Travel checklist</h2>
+      <p>Keep track of what to pack — check items off as you go.</p>
+    </div>
+    <div class="planner-panel reveal" style="max-width:640px;">
+      <div class="checklist-input">
+        <input type="text" id="checklist-input" placeholder="Add an item, e.g. Sunscreen">
+        <button class="btn btn-primary btn-sm" id="checklist-add">Add</button>
+      </div>
+      <div class="checklist-items" id="checklist-items"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+      <p>Trip Tales helps everyday travelers plan smarter trips across India — itineraries, budgets, routes and weather, all in one lightweight app.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul>
+      <li><a href="planner.html">Trip Planner</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="budget.html">Budget Calculator</a></li>
+      <li><a href="hotels.html">Hotels</a></li>
+    </ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="weather.html">Weather</a></li>
+    </ul></div>
+    <div><h4>Stay in the loop</h4><ul><li><a href="contact.html">Get travel tips &amp; deals →</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Trip Tales. Built as a demo travel-planning project.</div>
+</footer>
+
+<div class="back-to-top" aria-label="Back to top">↑</div>
+
+<script src="js/script.js"></script>
+<script src="js/planner.js"></script>
+</body>
+</html>

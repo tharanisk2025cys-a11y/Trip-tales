@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather — Trip Tales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="planner.html">Planner</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="budget.html">Budget</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="weather.html">Weather</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="planner.html" class="btn btn-primary btn-sm">Plan Your Trip</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img class="banner-img" src="https://images.unsplash.com/photo-1626016570423-63d7ee7ae6df?q=80&w=1600&auto=format&fit=crop" alt="Cloudy hills over Shimla, Himachal Pradesh">
+  <div class="banner-overlay"></div>
+  <div class="container">
+    <div class="eyebrow">Weather</div>
+    <h1>Check before you pack</h1>
+    <p>Search an Indian destination to see current conditions. Connect an OpenWeather API key for live data.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container" style="max-width:560px;">
+    <div class="search-bar reveal">
+      <input type="text" id="weather-search" placeholder="Search a city, e.g. Ooty">
+      <button class="btn btn-primary" id="weather-btn">Check Weather</button>
+    </div>
+
+    <div class="weather-card reveal" id="weather-card">
+      <div class="icon-big" id="w-icon">☀️</div>
+      <div class="temp" id="w-temp">--°C</div>
+      <div id="w-place">Search a destination above</div>
+      <div id="w-desc" style="opacity:.85;font-size:0.9rem;margin-top:4px;"></div>
+      <div class="weather-grid">
+        <div class="stat"><strong id="w-humidity">--%</strong><span>Humidity</span></div>
+        <div class="stat"><strong id="w-wind">-- km/h</strong><span>Wind Speed</span></div>
+        <div class="stat"><strong id="w-feels">--°C</strong><span>Feels Like</span></div>
+      </div>
+    </div>
+    <p style="color:var(--text-muted);font-size:0.82rem;margin-top:16px;">Note: this demo uses simulated weather data. Add an OpenWeather API key in <code>js/weather.js</code> to fetch live conditions.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="logo"><span class="mark">✈️</span>Trip<span class="accent">Tales</span></a>
+      <p>Trip Tales helps everyday travelers plan smarter trips across India — itineraries, budgets, routes and weather, all in one lightweight app.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div><h4>Explore</h4><ul>
+      <li><a href="planner.html">Trip Planner</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="budget.html">Budget Calculator</a></li>
+      <li><a href="hotels.html">Hotels</a></li>
+    </ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="weather.html">Weather</a></li>
+    </ul></div>
+    <div><h4>Stay in the loop</h4><ul><li><a href="contact.html">Get travel tips &amp; deals →</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Trip Tales. Built as a demo travel-planning project.</div>
+</footer>
+
+<div class="back-to-top" aria-label="Back to top">↑</div>
+
+<script src="js/script.js"></script>
+<script src="js/weather.js"></script>
+</body>
+</html>

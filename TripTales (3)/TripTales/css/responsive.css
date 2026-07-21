@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Trip Tales — Responsive rules
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { order: -1; max-width: 420px; margin: 0 auto 30px; }
+  .hero-badge { display: none; }
+  .form-grid { grid-template-columns: 1fr; }
+  .weather-grid { grid-template-columns: repeat(3, 1fr); }
+  .page-hero { padding: calc(var(--nav-h) + 60px) 0 60px; }
+}
+
+@media (max-width: 760px) {
+  .nav-links { position: fixed; top: var(--nav-h); left: 0; right: 0; background: var(--surface);
+    flex-direction: column; align-items: stretch; padding: 16px; gap: 4px;
+    box-shadow: var(--shadow-md); transform: translateY(-140%); transition: transform var(--transition);
+    border-bottom: 1px solid var(--border); }
+  .nav-links.open { transform: translateY(0); }
+  .nav-links a { padding: 14px 18px; }
+  .hamburger { display: flex; }
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .section { padding: 60px 0; }
+  .planner-panel, .form-panel { padding: 26px; }
+  .hero-stats { gap: 22px; flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .hero-text h1 { font-size: 2.1rem; }
+  .btn { padding: 13px 22px; font-size: 0.88rem; }
+  .day-block { padding: 20px 18px 20px 54px; }
+  .hero-top-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .stamp-badge { width: 76px; height: 76px; }
+}
